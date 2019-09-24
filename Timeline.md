@@ -6,6 +6,7 @@
 
 **By Friday Sept 27 12am**
 * Complete homepage
+* Initially only 25 most recent posts (bonus: infinite scroll)
 
 **By Saturday Sept 28 12pm**
 * Complete CRUD for posts/comments
